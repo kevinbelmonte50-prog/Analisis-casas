@@ -34,12 +34,13 @@ Seaborn
 Scikit-learn
 ⚙️ Instalación
 Clonar el repositorio:
-git clone https://github.com/tu-usuario/eda-housing.git
+git clone https://github.com/kevinbelmonte50-prog
+/analisis_precios_casas.py
 cd eda-housing
 Instalar dependencias:
 pip install pandas numpy matplotlib seaborn scikit-learn
 Ejecutar el análisis:
-python eda_housing.py
+python analisis_precios_casas.py
 📈 Análisis realizado
 1. Carga de datos
 Se importa el dataset desde Scikit-learn
